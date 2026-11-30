@@ -1,0 +1,13 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+/bin/
+
+# Test binary & coverage
+*.test
+*.out
+
+# Environment / secrets (NEVER commit secrets)
+.env
